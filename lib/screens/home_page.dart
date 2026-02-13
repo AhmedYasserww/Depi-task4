@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../widgets/home_screen_body.dart';
+import '../widgets/home_page_body.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
