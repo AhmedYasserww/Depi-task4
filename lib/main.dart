@@ -1,5 +1,5 @@
+import 'package:depi_4/screens/navigation_bar_view.dart';
 import 'package:flutter/material.dart';
-import 'screens/home_page.dart';
 
 void main() {
   runApp(const FoodieApp());
@@ -16,7 +16,7 @@ class FoodieApp extends StatelessWidget {
         scaffoldBackgroundColor: const Color(0xFFF7F7F7),
         fontFamily: 'Poppins',
       ),
-      home: const HomePage(),
+      home: CustomNavBar(),
     );
   }
 }
